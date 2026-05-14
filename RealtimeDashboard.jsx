@@ -1,0 +1,4 @@
+import App from "./src/App";
+import "./src/styles.css";
+
+export default App;
